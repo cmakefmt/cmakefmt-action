@@ -22,5 +22,9 @@
     "ts-jest": "^29.2.0",
     "typescript": "^6.0.2"
   },
-  "license": "MIT OR Apache-2.0"
+  "license": "MIT OR Apache-2.0",
+  "overrides": {
+    "glob": "^15.0.19",
+    "minimatch": "^11.0.30"
+  }
 }
