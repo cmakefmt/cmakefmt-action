@@ -9,18 +9,18 @@
     "test": "jest"
   },
   "dependencies": {
-    "@actions/core": "^2.0.3",
-    "@actions/exec": "^2.0.0",
-    "@actions/http-client": "^3.0.2",
-    "@actions/tool-cache": "^3.0.1"
+    "@actions/core": "^3.0.1",
+    "@actions/exec": "^3.0.0",
+    "@actions/http-client": "^4.0.1",
+    "@actions/tool-cache": "^4.0.0"
   },
   "devDependencies": {
     "@types/jest": "^30.0.0",
-    "@types/node": "^25.5.2",
-    "@vercel/ncc": "^0.38.3",
-    "jest": "^30.3.0",
-    "ts-jest": "^29.2.0",
-    "typescript": "^6.0.2"
+    "@types/node": "^20.19.43",
+    "@vercel/ncc": "^0.45.1",
+    "jest": "^30.5.2",
+    "ts-jest": "^29.4.16",
+    "typescript": "^6.0.3"
   },
   "license": "MIT OR Apache-2.0",
   "overrides": {
