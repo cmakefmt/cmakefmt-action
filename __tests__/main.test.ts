@@ -32,11 +32,11 @@ jest.mock("@actions/core", () => ({
     addCodeBlock: jest.fn().mockReturnThis(),
     write: jest.fn().mockResolvedValue(undefined),
   },
-}));
+}), { virtual: true });
 
 jest.mock("@actions/exec", () => ({
   exec: jest.fn(),
-}));
+}), { virtual: true });
 
 jest.mock("@actions/tool-cache", () => ({
   find: jest.fn(),
@@ -44,11 +44,11 @@ jest.mock("@actions/tool-cache", () => ({
   extractTar: jest.fn(),
   extractZip: jest.fn(),
   cacheDir: jest.fn(),
-}));
+}), { virtual: true });
 
 jest.mock("@actions/http-client", () => ({
   HttpClient: jest.fn(),
-}));
+}), { virtual: true });
 
 import * as core from "@actions/core";
 import * as exec from "@actions/exec";
